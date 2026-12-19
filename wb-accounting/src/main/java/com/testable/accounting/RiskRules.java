@@ -28,7 +28,7 @@ public final class RiskRules {
         if (manual) {
             return true;
         }
-        if (amount > REVIEW_LIMIT && (score < 600 || flagged)) {
+        if (amount >= REVIEW_LIMIT && (score < 600 || flagged)) {
             return true;
         }
         if (region == "US" && score < 500) {
