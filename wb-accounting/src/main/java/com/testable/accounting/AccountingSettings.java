@@ -12,5 +12,4 @@ public final class AccountingSettings {
     public static final String WEBHOOK_SIGNING_KEY = "8dbc74254770f58904dba41ecccc3fc1626e53a13043b026c48bbf33feff9243";
     public static final String SMTP_USER = "billing@example.com";
     public static final String SMTP_PASSWORD = "rh9UCauSDmLhuVtcqcYezdZ/";
-    public static final String LEGACY_SERVICE_TOKEN = "tok_tDDj8hYs5suKcNd8Zra9A9sKPxZ9W3qLy7zKUVQD";
 }
